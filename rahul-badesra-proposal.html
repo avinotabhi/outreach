@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal for Rahul Badesra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, warm, clear. A partnership offer, not a sales pitch.
+   IDEA: J Curve "Ink & Ember" proposal, a printed engagement letter on warm paper.
+   PICTURE: a six-month runway that ends at the April 2027 launch of Build Your Shred.
+   COLOUR and TYPE: warm paper, ink, J Curve blue #0071E3, ember accent. Playfair Display, DM Sans, DM Mono.
+   LAYOUT: hero with runway, the goal, scope, deliverables, roadmap, goals, guarantee, investment, proof, next steps. */
+:root{color-scheme:light dark;
+--bg:light-dark(#F6F1E8,#14120F);--paper:light-dark(#FFFCF6,#1D1A16);--ink:light-dark(#1B1A17,#F2ECE1);
+--mute:light-dark(#6B655B,#A69E90);--line:light-dark(#E4DBCB,#34302A);--blue:#0071E3;--blue2:light-dark(#E6F0FC,#10243B);--ember:light-dark(#B5652B,#E0915A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(27px,3.4vw,36px);margin-bottom:14px}h3{font-size:20px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lab{font-family:"DM Mono",monospace;font-size:13px;color:var(--blue);margin-bottom:10px}
+.lede{font-size:18px;color:var(--mute)}
+.alt{background:var(--paper);border-block:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav b{font-family:"Playfair Display",serif;font-size:18px;margin-right:auto}nav b span{color:var(--blue)}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;padding:6px 0}nav a:hover{color:var(--blue)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-family:"DM Mono",monospace;font-size:13px;color:var(--mute)}
+.runway{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}
+.runway svg{width:100%;height:auto;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}
+.alt .card{background:var(--bg)}
+.card p,.card li{font-size:15.5px;color:var(--mute)}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:5px 0}
+.card.blue{background:var(--blue2);border-color:transparent}
+.goal{font-family:"Playfair Display",serif;font-size:clamp(22px,2.6vw,28px);line-height:1.3;border-left:3px solid var(--blue);padding-left:20px;max-width:58ch;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin-top:20px;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.alt table{background:var(--bg)}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15.5px}
+th{font-family:"DM Mono",monospace;font-weight:500;font-size:13px;color:var(--mute)}
+td:last-child{white-space:nowrap;font-family:"DM Mono",monospace;font-size:14px}
+tr:last-child td{border-bottom:0}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:26px;border-top:3px solid var(--blue)}
+.road div{padding:18px 18px 0 0}
+.road strong{font-family:"DM Mono",monospace;font-size:13px;color:var(--blue);display:block;margin-bottom:6px}
+.road p{font-size:15.5px;color:var(--mute)}
+.fine{font-size:14px;color:var(--mute)}
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.price .card{padding:26px}
+.amt{font-family:"Playfair Display",serif;font-size:clamp(34px,4.4vw,46px);line-height:1;margin:8px 0}
+.amt s{font-size:.5em;color:var(--mute);font-family:"DM Sans",sans-serif;margin-right:8px}
+.pill{display:inline-block;font-family:"DM Mono",monospace;font-size:12px;background:var(--blue);color:#fff;border-radius:99px;padding:4px 10px}
+.guar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.guar .card{border-top:3px solid var(--ember)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:"DM Mono",monospace;font-size:14px}
+footer{padding:28px max(5vw,16px);font-size:13px;color:var(--mute);text-align:center}
+.runway .draw{stroke-dasharray:800;stroke-dashoffset:800;animation:d 2s ease-out .2s forwards}
+@keyframes d{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.runway .draw{animation:none;stroke-dashoffset:0}}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.price{grid-template-columns:1fr}.road{grid-template-columns:1fr}nav a{display:none}
+table,thead,tbody,tr,td{display:block}thead{display:none}tr{padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:3px 16px}td:last-child{white-space:normal}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>J <span>Curve</span></b>
+<a href="#scope">Scope</a><a href="#deliverables">Deliverables</a><a href="#roadmap">Roadmap</a><a href="#guarantee">Guarantee</a><a href="#investment">Investment</a></div></nav>
+
+<header class="band"><div class="wrap"><div class="hero">
+<div>
+<div class="lab">Partnership proposal</div>
+<h1>From 400K to one million: a six-month creative partnership</h1>
+<p class="lede" style="margin-top:16px">A six-month creative direction and strategy partnership for Rahul Badesra, designed to break out of the 300 to 400K bubble and position you as the definitive voice on modern Indian masculinity.</p>
+<div class="meta"><span>Prepared by Avi Sharma, Founder, J Curve</span><span>28 November 2026</span><span>Valid until 7 December 2026</span></div>
+</div>
+<div class="runway" aria-label="Six-month runway from December 2026 to May 2027, with the book launch in April 2027">
+<svg viewBox="0 0 520 260" role="img">
+<defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0071E3" stop-opacity=".2"/><stop offset="1" stop-color="#0071E3" stop-opacity="0"/></linearGradient></defs>
+<path d="M30 200 C120 196 170 185 230 165 C300 140 360 100 490 30 L490 215 L30 215Z" fill="url(#g)"/>
+<path class="draw" d="M30 200 C120 196 170 185 230 165 C300 140 360 100 490 30" fill="none" stroke="#0071E3" stroke-width="4" stroke-linecap="round"/>
+<line x1="30" y1="215" x2="490" y2="215" stroke="currentColor" stroke-opacity=".15"/>
+<g font-family="DM Mono" font-size="12" fill="currentColor" opacity=".55">
+<text x="22" y="240">Dec</text><text x="100" y="240">Jan</text><text x="178" y="240">Feb</text><text x="256" y="240">Mar</text><text x="334" y="240">Apr</text><text x="412" y="240">May</text></g>
+<line x1="345" y1="80" x2="345" y2="215" stroke="#B5652B" stroke-dasharray="4 4"/>
+<circle cx="345" cy="105" r="8" fill="#B5652B"/>
+<text x="270" y="64" font-family="DM Sans" font-size="15" font-weight="600" fill="currentColor">Build Your Shred launches</text>
+<text x="40" y="186" font-family="DM Sans" font-size="14" fill="currentColor" opacity=".65">Reset and test</text>
+<text x="190" y="140" font-family="DM Sans" font-size="14" fill="currentColor" opacity=".65">Scale winners</text>
+</svg>
+</div>
+</div></div></header>
+
+<section class="band alt"><div class="wrap">
+<div class="lab">The goal</div>
+<h2>What you told us you want</h2>
+<p class="goal">"To be the first name people think of for modern masculinity, grooming and lifestyle operating systems."</p>
+<div class="grid">
+<div class="card"><h3>Where you are</h3><p>Around 400K across Instagram and YouTube, a proven coaching funnel, 70,000+ men helped, a strong execution team and a Penguin book arriving in April 2027.</p></div>
+<div class="card"><h3>What is missing</h3><p>A dedicated thinking partner for ideation, scripting and storytelling, and a playbook refreshed for how the platforms work in 2026.</p></div>
+<div class="card blue"><h3>Where we are heading</h3><p>A brand that breaks past one million, where grooming is the entry point and SHRED is the authority, with the book launching into peak momentum.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="scope"><div class="wrap">
+<div class="lab">Scope of partnership</div>
+<h2>The thinking layer on top of your team</h2>
+<p>Your team already handles editing and posting. J Curve takes ownership of what gets made and why: strategy, ideas, scripts and creative direction. You work with me directly on every piece of strategy and every script.</p>
+<div class="grid">
+<div class="card"><h3>Content strategy</h3><p>Positioning, content pillars, platform playbooks for Instagram and YouTube, updated as the algorithms change.</p></div>
+<div class="card"><h3>IP development</h3><p>New signature formats built to stand alone in the feed, tested quickly and scaled when the data says so.</p></div>
+<div class="card"><h3>Scripting and storytelling</h3><p>Hooks, scripts and story structure for short-form and long-form, written in your voice.</p></div>
+<div class="card"><h3>Creative direction</h3><p>Briefs, shot lists and feedback for your editors and designers, so every script is executed the way it was imagined.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="deliverables"><div class="wrap">
+<div class="lab">Deliverables</div>
+<h2>Exactly what you receive</h2>
+<h3 style="margin-top:20px">One-time, in the first 21 days</h3>
+<table><thead><tr><th>Deliverable</th><th>Detail</th><th>Timing</th></tr></thead><tbody>
+<tr><td>Onboarding deep-dive</td><td>Goals, voice, creators you admire, audience and past performance</td><td>Week 1</td></tr>
+<tr><td>Content and channel audit</td><td>What is working, what has plateaued, baseline metrics on both platforms</td><td>Week 2</td></tr>
+<tr><td>IP bank</td><td>15 to 20 new format concepts to choose from together</td><td>Week 2</td></tr>
+<tr><td>2026 playbook v1</td><td>Hook frameworks, infotainment structures, posting and testing rules</td><td>Week 3</td></tr>
+<tr><td>Human-first visual SOP</td><td>Guidelines for editors and designers to remove the AI-generated look</td><td>Week 3</td></tr>
+</tbody></table>
+<h3 style="margin-top:30px">Every month</h3>
+<table><thead><tr><th>Deliverable</th><th>Detail</th><th>Volume</th></tr></thead><tbody>
+<tr><td>Short-form scripts</td><td>Reels and Shorts, hook-first, written for your voice</td><td>12 per month</td></tr>
+<tr><td>Long-form YouTube</td><td>Full scripts or detailed outlines, plus title and thumbnail direction</td><td>4 per month</td></tr>
+<tr><td>Hook bank</td><td>Fresh hook options to test across formats and trial reels</td><td>30 per month</td></tr>
+<tr><td>Format experiments</td><td>New IPs or angles tested, with a clear verdict on each</td><td>2 to 3 per month</td></tr>
+<tr><td>Editor and designer briefs</td><td>Creative direction per piece, plus feedback on first cuts</td><td>Every script</td></tr>
+<tr><td>Weekly creative call</td><td>Ideation, review and planning with you and your team</td><td>4 per month</td></tr>
+<tr><td>Monthly performance review</td><td>What worked, what didn't, what we change next month</td><td>1 per month</td></tr>
+<tr><td>Direct access</td><td>WhatsApp access to me on working days</td><td>Ongoing</td></tr>
+<tr><td>In-person strategy session</td><td>Gurgaon or Delhi</td><td>Every 2 months</td></tr>
+</tbody></table>
+<h3 style="margin-top:30px">Book launch support</h3>
+<p>From month 3, a dedicated content arc for Build Your Shred: pre-launch storytelling, launch-week content plan, and talking points and angles for podcasts, collaborations and press.</p>
+<p class="fine">Not included: video editing, posting, graphic design execution, paid ads management and talent management. These stay with your team or partners, and we coordinate closely with them.</p>
+</div></section>
+
+<section class="band" id="roadmap"><div class="wrap">
+<div class="lab">Six-month roadmap</div>
+<h2>Reset, test, scale, launch</h2>
+<div class="road">
+<div><strong>Month 1</strong><h3>Reset</h3><p>Onboarding, audit, IP bank, playbook and visual SOP. First new scripts go live.</p></div>
+<div><strong>Months 2 to 3</strong><h3>Test</h3><p>Rapid experiments across new IPs, hooks and trial reels. Find the formats the audience rewards.</p></div>
+<div><strong>Months 4 to 5</strong><h3>Scale</h3><p>Double down on the winners. Long-form quality push on YouTube. Book pre-launch arc begins.</p></div>
+<div><strong>Month 6</strong><h3>Launch and plan</h3><p>Ride the launch momentum. Review the six months and plan the next phase together.</p></div>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<div class="lab">Goals we are building toward</div>
+<h2>Ambitious targets, measured openly</h2>
+<div class="grid">
+<div class="card"><h3>By month 3</h3><p>A clear set of winning formats, multiple breakout videos, around 100K new followers, and the brand in a strong position to aim for one million followers across Instagram and YouTube.</p></div>
+<div class="card blue"><h3>By month 6</h3><p>Targeting one million followers across both platforms, with the book launched into peak attention.</p></div>
+<div class="card"><h3>Beyond</h3><p>An authority position that makes podcasts, collaborations, brand partnerships and paid scaling work harder for you.</p></div>
+</div>
+<p class="fine" style="margin-top:18px">These are shared goals, not promised outcomes. Platform algorithms and audience behaviour are outside anyone's control, which is why our guarantee below covers what we fully control.</p>
+</div></section>
+
+<section class="band" id="guarantee"><div class="wrap">
+<div class="lab">Our guarantee</div>
+<h2>You carry less of the risk</h2>
+<div class="guar">
+<div class="card"><h3>Delivery guarantee</h3><p>Every deliverable listed above arrives on time, every month. If we miss a monthly commitment, the shortfall is made up in the following month at no extra cost.</p></div>
+<div class="card"><h3>Momentum guarantee</h3><p>If your average reel views at the end of month 6 are not higher than your November 2026 baseline, we continue for a seventh month at no cost.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="investment"><div class="wrap">
+<div class="lab">Investment</div>
+<h2>A six-month bet on the brand</h2>
+<div class="price">
+<div class="card"><h3>Monthly</h3><div class="amt"><s>₹50,000</s>₹45,000</div><p>Per month, billed monthly in advance.</p></div>
+<div class="card blue"><span class="pill">Recommended</span><h3 style="margin-top:10px">Six-month partnership</h3><div class="amt"><s>₹3,00,000</s>₹2,40,000</div><p>Equivalent to ₹40,000 per month, a saving of ₹60,000. Paid in three instalments of ₹80,000 every two months, the first at kickoff.</p></div>
+</div>
+<p style="margin-top:16px"><b>All prices are exclusive of 18% GST,</b> which is added to each invoice. Monthly: ₹45,000 + ₹8,100 GST = ₹53,100. Six-month instalment: ₹80,000 + ₹14,400 GST = ₹94,400.</p>
+<p class="fine">The six-month rate reflects the long-term partnership we both want to build.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="lab">Why J Curve</div>
+<h2>Built on creator growth that has worked before</h2>
+<div class="grid">
+<div class="card"><h3>A million in under seven months</h3><p>As part of Aleena Rais's growth team, I helped the brand gain around one million followers in six to seven months, then scale courses to ₹50 lakh a month through organic and paid together.</p></div>
+<div class="card"><h3>Creators and founders today</h3><p>Current work includes Shwetabh Gangwar, Janhavi Panwar, Dr. Jaanvi Taneja and Suprava Sabat, along with founders in the YC and SF investor circle.</p></div>
+<div class="card"><h3>Founder-led, always</h3><p>I keep a small client roster on purpose. You work with me directly on every strategy and every script, start to finish.</p></div>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<div class="lab">Next steps</div>
+<h2>Getting started</h2>
+<ol class="steps">
+<li><div><b>Confirm the plan</b> and any changes you would like to the scope.</div></li>
+<li><div><b>Sign and first instalment</b> to lock in the six-month rate.</div></li>
+<li><div><b>Onboarding session</b> in person in Gurgaon on 4 December, or on a call the same week.</div></li>
+<li><div><b>First 21 days</b> deliver the audit, IP bank, playbook and the first new scripts.</div></li>
+</ol>
+</div></section>
+
+<footer>J Curve by Avi · Prepared for Rahul Badesra · Confidential</footer>
+</body>
+</html>
